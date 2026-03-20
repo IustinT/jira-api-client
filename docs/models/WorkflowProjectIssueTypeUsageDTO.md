@@ -1,0 +1,13 @@
+# Atlassian.Model.WorkflowProjectIssueTypeUsageDTO
+Issue types associated with the workflow for a project.
+
+## Properties
+
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**IssueTypes** | [**WorkflowProjectIssueTypeUsagePage**](WorkflowProjectIssueTypeUsagePage.md) |  | [optional] 
+**ProjectId** | **string** | The ID of the project. | [optional] 
+**WorkflowId** | **string** | The ID of the workflow. | [optional] 
+
+[[Back to Model list]](../../README.md#documentation-for-models) [[Back to API list]](../../README.md#documentation-for-api-endpoints) [[Back to README]](../../README.md)
+

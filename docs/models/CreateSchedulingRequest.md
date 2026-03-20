@@ -1,0 +1,14 @@
+# Atlassian.Model.CreateSchedulingRequest
+
+## Properties
+
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**Estimation** | **string** | The estimation unit for the plan. This must be \&quot;StoryPoints\&quot;, \&quot;Days\&quot; or \&quot;Hours\&quot;. | 
+**Dependencies** | **string** | The dependencies for the plan. This must be \&quot;Sequential\&quot; or \&quot;Concurrent\&quot;. | [optional] 
+**EndDate** | [**CreateDateFieldRequest**](CreateDateFieldRequest.md) | The end date field for the plan. | [optional] 
+**InferredDates** | **string** | The inferred dates for the plan. This must be \&quot;None\&quot;, \&quot;SprintDates\&quot; or \&quot;ReleaseDates\&quot;. | [optional] 
+**StartDate** | [**CreateDateFieldRequest**](CreateDateFieldRequest.md) | The start date field for the plan. | [optional] 
+
+[[Back to Model list]](../../README.md#documentation-for-models) [[Back to API list]](../../README.md#documentation-for-api-endpoints) [[Back to README]](../../README.md)
+

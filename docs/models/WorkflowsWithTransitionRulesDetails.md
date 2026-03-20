@@ -1,0 +1,11 @@
+# Atlassian.Model.WorkflowsWithTransitionRulesDetails
+Details of workflows and their transition rules to delete.
+
+## Properties
+
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**Workflows** | [**List&lt;WorkflowTransitionRulesDetails&gt;**](WorkflowTransitionRulesDetails.md) | The list of workflows with transition rules to delete. | 
+
+[[Back to Model list]](../../README.md#documentation-for-models) [[Back to API list]](../../README.md#documentation-for-api-endpoints) [[Back to README]](../../README.md)
+
